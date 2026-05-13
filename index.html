@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Painel de Controle Flutuante -->
+    <div class="control-panel">
+        <button id="editModeBtn" class="control-btn" title="Ativar/Desativar Edição">
+            <i class="fas fa-edit"></i>
+            <span>Editar</span>
+        </button>
+        <button id="saveBtn" class="control-btn save-btn" title="Salvar Alterações" style="display: none;">
+            <i class="fas fa-save"></i>
+            <span>Salvar</span>
+        </button>
+        <button id="resetBtn" class="control-btn reset-btn" title="Resetar Textos">
+            <i class="fas fa-undo"></i>
+            <span>Resetar</span>
+        </button>
+    </div>
+
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2 class="editable" data-key="logo">Portfolio</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="editable" data-key="nav1">Início</a></li>
+                <li><a href="#sobre" class="editable" data-key="nav2">Sobre</a></li>
+                <li><a href="#formacao" class="editable" data-key="nav3">Formação</a></li>
+                <li><a href="#habilidades" class="editable" data-key="nav4">Habilidades</a></li>
+                <li><a href="#experiencia" class="editable" data-key="nav5">Experiência</a></li>
+                <li><a href="#contato" class="editable" data-key="nav6">Contato</a></li>
+            </ul>
+            
+            <!-- Botão de Troca de Tema -->
+            <button id="themeToggle" class="theme-toggle" title="Alternar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#inicio" class="editable" data-key="nav1">Início</a></li>
+            <li><a href="#sobre" class="editable" data-key="nav2">Sobre</a></li>
+            <li><a href="#formacao" class="editable" data-key="nav3">Formação</a></li>
+            <li><a href="#habilidades" class="editable" data-key="nav4">Habilidades</a></li>
+            <li><a href="#experiencia" class="editable" data-key="nav5">Experiência</a></li>
+            <li><a href="#contato" class="editable" data-key="nav6">Contato</a></li>
+        </ul>
+    </div>
+
+    <!-- Seção Hero -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="editable" data-key="heroTitle">Olá, eu sou <span class="highlight">Desenvolvedor</span></h1>
+                    <h2 class="editable" data-key="heroSubtitle">Estudante de Análise e Desenvolvimento de Sistemas</h2>
+                    <p class="editable" data-key="heroDesc">Transformando ideias em soluções tecnológicas inovadoras. Apaixonado por programação, redes e novas tecnologias.</p>
+                    <div class="hero-buttons">
+                        <a href="#contato" class="btn btn-primary editable" data-key="btn1">Entre em Contato</a>
+                        <a href="#formacao" class="btn btn-secondary editable" data-key="btn2">Conheça Minha Trajetória</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="photo-upload-container">
+                        <img src="https://via.placeholder.com/400x400/65a30d/ffffff?text=Sua+Foto" alt="Foto do Profissional" class="profile-photo" id="profilePhoto">
+                        <div class="photo-overlay">
+                            <label for="photoInput" class="upload-btn">
+                                <i class="fas fa-camera"></i>
+                                <span>Alterar Foto</span>
+                            </label>
+                            <input type="file" id="photoInput" accept="image/*" hidden>
+                            <button class="remove-photo-btn" id="removePhoto" style="display: none;">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                        <div class="upload-hint">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Clique para adicionar sua foto</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2 class="section-title editable" data-key="aboutTitle">Sobre <span class="highlight">Mim</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="editable" data-key="aboutP1">Sou um estudante dedicado e proativo, cursando o Ensino Médio no C.E SESI 240 e o Curso Técnico em Análise e Desenvolvimento de Sistemas no SENAI.</p>
+                    <p class="editable" data-key="aboutP2">Minha jornada profissional começou na área mecânica, onde desenvolvi habilidades importantes como organização, trabalho em equipe e atendimento ao cliente. Atualmente, estou direcionando minha carreira para a área de tecnologia, com foco em desenvolvimento de sistemas e programação.</p>
+                    <p class="editable" data-key="aboutP3">Estou em constante aprendizado, buscando certificações e cursos para me manter atualizado com as últimas tendências do mercado de TI.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3 class="editable" data-key="stat1Num">2</h3>
+                        <p class="editable" data-key="stat1Text">Cursos em Andamento</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-certificate"></i>
+                        <h3 class="editable" data-key="stat2Num">5+</h3>
+                        <p class="editable" data-key="stat2Text">Certificações</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-code"></i>
+                        <h3 class="editable" data-key="stat3Num">1</h3>
+                        <p class="editable" data-key="stat3Text">Ano de Experiência</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Formação -->
+    <section id="formacao" class="education">
+        <div class="container">
+            <h2 class="section-title editable" data-key="eduTitle">Formação <span class="highlight">Acadêmica</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="editable" data-key="edu1Title">Curso Técnico em Análise e Desenvolvimento de Sistemas</h3>
+                        <h4 class="editable" data-key="edu1School">SENAI</h4>
+                        <p class="period editable" data-key="edu1Period">Em andamento</p>
+                        <p class="editable" data-key="edu1Desc">Formação técnica focada em desenvolvimento de sistemas, programação, bancos de dados e análise de sistemas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 class="editable" data-key="edu2Title">Ensino Médio</h3>
+                        <h4 class="editable" data-key="edu2School">C.E SESI 240</h4>
+                        <p class="period editable" data-key="edu2Period">Em andamento</p>
+                        <p class="editable" data-key="edu2Desc">Educação básica com enfoque em preparação para o ensino superior e mercado de trabalho.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="subsection-title editable" data-key="certTitle">Cursos e <span class="highlight">Certificações</span></h3>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h4 class="editable" data-key="cert1Title">Tecnologia da Informação Básica</h4>
+                    <p class="editable" data-key="cert1Desc">Fundamentos de TI e computação</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-file-excel"></i>
+                    <h4 class="editable" data-key="cert2Title">Excel Básico</h4>
+                    <p class="editable" data-key="cert2Desc">Planilhas e análise de dados</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-users"></i>
+                    <h4 class="editable" data-key="cert3Title">Comportamento no Ambiente de Trabalho</h4>
+                    <p class="editable" data-key="cert3Desc">CIC - Competências comportamentais</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-brain"></i>
+                    <h4 class="editable" data-key="cert4Title">Programação com Inteligência Artificial</h4>
+                    <p class="editable" data-key="cert4Desc">Em andamento</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fab fa-js"></i>
+                    <h4 class="editable" data-key="cert5Title">JavaScript - Cisco</h4>
+                    <p class="editable" data-key="cert5Desc">Em andamento</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-server"></i>
+                    <h4 class="editable" data-key="cert6Title">Sistemas Operacionais - Cisco</h4>
+                    <p class="editable" data-key="cert6Desc">Em andamento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Habilidades -->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <h2 class="section-title editable" data-key="skillsTitle">Qualificações e <span class="highlight">Competências</span></h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="editable" data-key="skillCat1"><i class="fas fa-network-wired"></i> Redes e Infraestrutura</h3>
+                    <ul>
+                        <li class="editable" data-key="skill1">Redes de computadores (estrutura, funcionamento e organização)</li>
+                        <li class="editable" data-key="skill2">Protocolos de rede e arquitetura cliente-servidor</li>
+                        <li class="editable" data-key="skill3">Sistemas operacionais Windows e Linux</li>
+                        <li class="editable" data-key="skill4">Segurança da informação</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="editable" data-key="skillCat2"><i class="fas fa-code"></i> Desenvolvimento</h3>
+                    <ul>
+                        <li class="editable" data-key="skill5">Lógica de programação</li>
+                        <li class="editable" data-key="skill6">Fundamentos de desenvolvimento de sistemas</li>
+                        <li class="editable" data-key="skill7">JavaScript (em formação)</li>
+                        <li class="editable" data-key="skill8">Programação com IA (em formação)</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="editable" data-key="skillCat3"><i class="fas fa-coins"></i> Tecnologias Emergentes</h3>
+                    <ul>
+                        <li class="editable" data-key="skill9">Criptomoedas</li>
+                        <li class="editable" data-key="skill10">Blockchain</li>
+                        <li class="editable" data-key="skill11">Ferramentas digitais</li>
+                        <li class="editable" data-key="skill12">Aprendizado contínuo de novas tecnologias</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="subsection-title editable" data-key="softSkillsTitle">Habilidades <span class="highlight">Pessoais</span></h3>
+            <div class="soft-skills">
+                <div class="soft-skill-item editable" data-key="soft1"><i class="fas fa-tasks"></i><span>Organização e responsabilidade</span></div>
+                <div class="soft-skill-item editable" data-key="soft2"><i class="fas fa-comments"></i><span>Boa comunicação interpessoal</span></div>
+                <div class="soft-skill-item editable" data-key="soft3"><i class="fas fa-lightbulb"></i><span>Proatividade e iniciativa</span></div>
+                <div class="soft-skill-item editable" data-key="soft4"><i class="fas fa-users-cog"></i><span>Trabalho em equipe</span></div>
+                <div class="soft-skill-item editable" data-key="soft5"><i class="fas fa-sync-alt"></i><span>Adaptabilidade a novos desafios</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Experiência -->
+    <section id="experiencia" class="experience">
+        <div class="container">
+            <h2 class="section-title editable" data-key="expTitle">Experiência <span class="highlight">Profissional</span></h2>
+            <div class="experience-card">
+                <div class="exp-header">
+                    <h3 class="editable" data-key="expJob">Ajudante Mecânico</h3>
+                    <h4 class="editable" data-key="expCompany">GV Motos</h4>
+                    <p class="period editable" data-key="expPeriod"><i class="far fa-calendar"></i> Outubro/2022 a Abril/2023</p>
+                </div>
+                <div class="exp-content">
+                    <h5 class="editable" data-key="expActivities">Atividades desenvolvidas:</h5>
+                    <ul>
+                        <li class="editable" data-key="expAct1"><i class="fas fa-check"></i> Apoio na manutenção preventiva e corretiva de motocicletas</li>
+                        <li class="editable" data-key="expAct2"><i class="fas fa-check"></i> Atendimento ao cliente, auxiliando na identificação de demandas</li>
+                        <li class="editable" data-key="expAct3"><i class="fas fa-check"></i> Organização de estoque e ambiente de trabalho</li>
+                        <li class="editable" data-key="expAct4"><i class="fas fa-check"></i> Suporte em processos de aquisição de peças e materiais</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title editable" data-key="contactTitle">Entre em <span class="highlight">Contato</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="editable" data-key="contactHeader">Vamos conversar!</h3>
+                    <p class="editable" data-key="contactDesc">Estou sempre aberto a novas oportunidades e parcerias. Entre em contato comigo!</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span class="editable" data-key="contactEmail">seu.email@exemplo.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span class="editable" data-key="contactPhone">(XX) XXXXX-XXXX</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="editable" data-key="contactLocation">Sua Cidade - Estado</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="editable" data-key="footer1">&copy; 2026 - Todos os direitos reservados</p>
+            <p class="editable" data-key="footer2">Desenvolvido com <i class="fas fa-heart"></i> e dedicação</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script>
+        // Textos originais para reset
+        const defaultTexts = {};
+
+        // Upload de Foto
+        const photoInput = document.getElementById('photoInput');
+        const profilePhoto = document.getElementById('profilePhoto');
+        const removePhoto = document.getElementById('removePhoto');
+        const uploadHint = document.querySelector('.upload-hint');
+
+        photoInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    profilePhoto.src = e.target.result;
+                    profilePhoto.style.opacity = '1';
+                    removePhoto.style.display = 'block';
+                    uploadHint.style.display = 'none';
+                    localStorage.setItem('profilePhoto', e.target.result);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        removePhoto.addEventListener('click', function(e) {
+            e.stopPropagation();
+            profilePhoto.src = 'https://via.placeholder.com/400x400/65a30d/ffffff?text=Sua+Foto'; // Placeholder verde
+            removePhoto.style.display = 'none';
+            uploadHint.style.display = 'flex';
+            photoInput.value = '';
+            localStorage.removeItem('profilePhoto');
+        });
+
+        window.addEventListener('load', function() {
+            const savedPhoto = localStorage.getItem('profilePhoto');
+            if (savedPhoto) {
+                profilePhoto.src = savedPhoto;
+                removePhoto.style.display = 'block';
+                uploadHint.style.display = 'none';
+            }
+            loadSavedTexts();
+            saveDefaultTexts();
+            initTheme();
+        });
+
+        // Sistema de Tema
+        function initTheme() {
+            // Padrão é Light (Verde), mas respeita preferência salva ou do sistema
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme ? savedTheme : (prefersDark ? 'dark' : 'light');
+            setTheme(theme);
+        }
+
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+            const icon = document.querySelector('#themeToggle i');
+            // Se for dark, mostra sol (para mudar para light), senão mostra lua
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            // Se for dark, muda para light. Se for light, muda para dark.
+            setTheme(current === 'dark' ? 'light' : 'dark');
+        });
+
+        // Sistema de Edição de Textos
+        let editMode = false;
+        const editModeBtn = document.getElementById('editModeBtn');
+        const saveBtn = document.getElementById('saveBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const editableElements = document.querySelectorAll('.editable');
+
+        function saveDefaultTexts() {
+            editableElements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (key && !defaultTexts[key]) {
+                    defaultTexts[key] = el.innerHTML;
+                }
+            });
+        }
+
+        function loadSavedTexts() {
+            editableElements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (key) {
+                    const savedText = localStorage.getItem(`text_${key}`);
+                    if (savedText) {
+                        el.innerHTML = savedText;
+                    }
+                }
+            });
+        }
+
+        function saveTexts() {
+            editableElements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (key) {
+                    localStorage.setItem(`text_${key}`, el.innerHTML);
+                }
+            });
+            showToast('Textos salvos com sucesso!', 'success');
+        }
+
+        function resetTexts() {
+            if (confirm('Tem certeza que deseja resetar todos os textos para o original?')) {
+                editableElements.forEach(el => {
+                    const key = el.getAttribute('data-key');
+                    if (key && defaultTexts[key]) {
+                        el.innerHTML = defaultTexts[key];
+                        localStorage.removeItem(`text_${key}`);
+                    }
+                });
+                showToast('Textos resetados!', 'info');
+            }
+        }
+
+        editModeBtn.addEventListener('click', function() {
+            editMode = !editMode;
+            
+            editableElements.forEach(el => {
+                el.contentEditable = editMode;
+                if (editMode) {
+                    el.classList.add('editing');
+                } else {
+                    el.classList.remove('editing');
+                }
+            });
+
+            if (editMode) {
+                this.innerHTML = '<i class="fas fa-times"></i><span>Cancelar</span>';
+                this.classList.add('active');
+                saveBtn.style.display = 'flex';
+                showToast('Modo edição ativado! Clique nos textos para editar.', 'info');
+            } else {
+                this.innerHTML = '<i class="fas fa-edit"></i><span>Editar</span>';
+                this.classList.remove('active');
+                saveBtn.style.display = 'none';
+            }
+        });
+
+        saveBtn.addEventListener('click', function() {
+            saveTexts();
+            editModeBtn.click();
+        });
+
+        resetBtn.addEventListener('click', resetTexts);
+
+        document.querySelectorAll('a.editable').forEach(link => {
+            link.addEventListener('click', function(e) {
+                if (editMode) {
+                    e.preventDefault();
+                }
+            });
+        });
+
+        function showToast(message, type = 'info') {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.className = `toast ${type} show`;
+            setTimeout(() => {
+                toast.className = toast.className.replace('show', '');
+            }, 3000);
+        }
+
+        // Menu Mobile
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        hamburger.addEventListener('click', function() {
+            this.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (!editMode) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Animação ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.timeline-item, .cert-card, .skill-category, .stat-card, .experience-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            
+            if (window.scrollY > 100) {
+                navbar.style.boxShadow = isDark ? '0 2px 20px rgba(59, 130, 246, 0.3)' : '0 2px 20px rgba(132, 204, 22, 0.3)';
+                navbar.style.background = isDark ? 'rgba(15, 23, 42, 0.95)' : 'rgba(255, 255, 255, 0.95)';
+            } else {
+                navbar.style.boxShadow = 'none';
+                navbar.style.background = isDark ? '#0f172a' : '#ffffff';
+            }
+        });
+    </script>
+</body>
+</html>
